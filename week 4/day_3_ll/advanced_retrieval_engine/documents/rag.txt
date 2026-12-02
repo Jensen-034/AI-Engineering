@@ -1,0 +1,1 @@
+Retrieval Augmented Generation is an architecture that combines information retrieval with large language models. RAG retrieves relevant documents from an external knowledge source and provides them as context to an LLM. Its main components include document ingestion, chunking, embeddings, vector databases, retrievers and generation.

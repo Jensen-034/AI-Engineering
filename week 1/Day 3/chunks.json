@@ -1,0 +1,66 @@
+[
+  {
+    "text": "DAY 2\nLLM APIs &\nPrompt Engineering\nBuilding Intelligent AI Interactions\nLLM APIs\nPrompt Engineering\nStructured Outputs\nAI Communication Patterns",
+    "page": 1
+  },
+  {
+    "text": "Introduction to LLM APIs\nWhat is an API\nInterface connecting your app to AI \nmodels via HTTP requests\nAPI Lifecycle\nAuth → Request → Processing → \nResponse → Error handling\nRequest & Response\nJSON payloads carrying prompts in, \ncompletions out\nCommunication Flow\nClient → Gateway → Model → Token \nstream → Client\nAI Model Interaction\nStateless calls with full context on every \nrequest\nReal -world Usage\nChatbots, search, summarization, code \ngeneration",
+    "page": 2
+  },
+  {
+    "text": "age\nChatbots, search, summarization, code \ngeneration",
+    "page": 2
+  },
+  {
+    "text": "Chat Models vs Completion Models\nVS\nChat -based Models\nMulti -turn conversation\nMaintains context via messages[]\nRoles: system / user / assistant\nGPT-4, Claude, Gemini\nIdeal for agents & dialogue\nCompletion -based Models\nSingle prompt → single output\nNo built -in memory/context\nText-in → text -out pattern\nGPT-3, Davinci, older models\nGreat for one -shot tasks",
+    "page": 3
+  },
+  {
+    "text": "Roles in LLM Communication\nSYSTEM\nSets AI behavior, persona & constraints.\nRuns before every conversation.\n\"You are a helpful coding assistant. Always respond in Python.\"\nUSER\nThe human's message or question.\nTriggers the model to respond.\n\"Write a function to reverse a string in Python.\"\nASSISTANT\nModel's generated reply.\nCan be pre -seeded to steer output.\n\"def reverse_string(s): return s[:: -1]\"",
+    "page": 4
+  },
+  {
+    "text": "\"",
+    "page": 4
+  },
+  {
+    "text": "Structured Outputs & JSON Mode\nStructured Responses\nForce model output into predictable formats\nJSON Output Generation\nSet response_format: { type: \"json_object\" }\nSchema -based Responses\nDefine exact keys & value types expected\nData Formatting\nArrays, nested objects, enums —fully supported\nAPI Response Validation\nValidate with Zod, Pydantic, or JSON Schema\nJSON Mode Example\n{\n\"model\": \"gpt -4\",\n\"response_format\": {\n\"type\": \"json_object\"\n},\n\"messages\": [{\n\"role\": \"system\",\n\"content\": \"Return JSO",
+    "page": 5
+  },
+  {
+    "text": "response_format\": {\n\"type\": \"json_object\"\n},\n\"messages\": [{\n\"role\": \"system\",\n\"content\": \"Return JSON only\"\n},{\n\"role\": \"user\",\n\"content\": \"Extract name & age\"\n}]\n}",
+    "page": 5
+  },
+  {
+    "text": "Streaming & Real -time Responses\nRequest\nSent\nConnection\nOpened\nToken 1\nArrives\nToken 2\nArrives\nStream\nEnds\nKey Benefits\nFaster UX\nUsers see text appear instantly, not wait for full response\nProgressive Rendering\nStream tokens to UI as server -sent events (SSE)\nInterruptible\nCancel mid -stream if user navigates away or stops\nLive Chat Apps\nPowers ChatGPT -style typing effect in web apps",
+    "page": 6
+  },
+  {
+    "text": "Prompt Engineering Fundamentals\n01Prompt Design\nStructure your prompt with clear context, instruction, and \noutput format specifications.\n02Clear Instructions\nBe explicit —ambiguity leads to unpredictable outputs. Use \naction verbs and constraints.\n03Context -aware Prompting\nInclude all relevant background info the model needs —it \nhas no memory between calls.\n04Response Optimization\nSpecify length, tone, format (JSON, markdown, list) to shape \nthe output.\n05Prompt Templates\nBuild reusable templ",
+    "page": 7
+  },
+  {
+    "text": "h, tone, format (JSON, markdown, list) to shape \nthe output.\n05Prompt Templates\nBuild reusable templates with variables: {topic}, {language}, \n{audience}.\n06AI Behavior Control\nUse system prompts to lock persona, restrict topics, and \nenforce output style.",
+    "page": 7
+  },
+  {
+    "text": "Advanced Prompting Techniques\nZero -shot\nNo examples given\nAsk directly —best for simple tasks where \nthe model needs no guidance.\nFew-shot\n2–5 examples\nProvide sample Q&A pairs to pattern -\nmatch complex or novel formats.\nChain of Thought\n\"Think step by step\"\nElicits reasoning traces, dramatically \nimproves multi -step problems.\nReAct\nReason + Act\nInterleave thinking with tool calls: Thought \n→ Action → Observation.\nPersona\nRole assignment\nUse \"You are an expert X\" to tune tone, \ndepth, and dom",
+    "page": 8
+  },
+  {
+    "text": "ction → Observation.\nPersona\nRole assignment\nUse \"You are an expert X\" to tune tone, \ndepth, and domain knowledge.\nStructured\nOutput schema\nConstrain output to JSON, XML, or \nmarkdown tables for reliable parsing.",
+    "page": 8
+  },
+  {
+    "text": "AI Safety & Guardrails\n⚠Threat Vectors\nHIGHPrompt Injection\nMalicious input overrides system instructions\nHIGHJailbreaking\nCrafted prompts bypass content filters\nMEDData Leakage\nSystem prompt or training data exposed✓Best Practice Guardrails\nInput Validation\nSanitize & length -limit all user inputs\nOutput Filtering\nPost -process responses with rule -based filters\nRate Limiting\nPrevent abuse and runaway API costs\nResponsible AI Systems = Input Validation + Output Filtering + Rate Limiting + Human",
+    "page": 9
+  },
+  {
+    "text": "naway API costs\nResponsible AI Systems = Input Validation + Output Filtering + Rate Limiting + Human Oversight",
+    "page": 9
+  },
+  {
+    "text": "Practical Labs & Mini Project\n🔬Practical Labs\nPrompt Playground —experiment with zero/few -shot \nprompts\nPrompt Comparison App —A/B test outputs across \nmodels\n🚀Mini Project\nAI Resume Reviewer\nUpload a resume → AI extracts skills, scores sections, suggests \nimprovements using structured JSON output.\nSkills Gained\nAPI Integration\n Prompt Optimization\n Structured AI Applications",
+    "page": 10
+  }
+]

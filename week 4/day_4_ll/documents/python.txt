@@ -1,0 +1,7 @@
+Python is a high-level, interpreted programming language.
+
+Python is widely used in artificial intelligence,
+machine learning, data science and web development.
+
+Popular Python frameworks include FastAPI,
+Django, Flask, TensorFlow and PyTorch.

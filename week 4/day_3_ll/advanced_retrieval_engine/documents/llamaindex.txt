@@ -1,0 +1,1 @@
+LlamaIndex is a framework for building context-augmented LLM applications. It provides document loaders, node parsers, embedding integrations, vector indexes, retrievers and query engines. It supports advanced retrieval techniques such as hybrid search, metadata filtering and reranking.

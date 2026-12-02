@@ -1,0 +1,5 @@
+Artificial Intelligence is a field of computer science
+that focuses on developing intelligent machines.
+
+Machine Learning is a subset of AI that enables systems
+to learn patterns from data.

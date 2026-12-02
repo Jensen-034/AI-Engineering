@@ -1,0 +1,13 @@
+LangChain is a framework for building applications powered by language models.
+
+ReAct stands for Reasoning and Acting. It enables an agent to choose actions, observe tool results, and continue toward a solution.
+
+Tool calling allows an LLM to request the execution of functions provided by an application.
+
+FastAPI is a Python framework used to build APIs.
+
+Python asyncio supports asynchronous programming and concurrent handling of waiting operations.
+
+Streaming allows an application to deliver generated output incrementally.
+
+Pytest is a Python testing framework used to verify application behavior.

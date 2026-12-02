@@ -1,0 +1,1 @@
+Python is a high-level programming language widely used in software development, automation, data science and artificial intelligence. Python supports object-oriented, procedural and functional programming. Popular libraries include NumPy, Pandas, FastAPI, PyTorch and Scikit-learn.

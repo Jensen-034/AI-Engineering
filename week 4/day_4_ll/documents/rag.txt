@@ -1,0 +1,8 @@
+Retrieval Augmented Generation (RAG) is a technique
+that combines information retrieval with large language models.
+
+RAG retrieves relevant information from external documents
+and provides that information as context to an LLM.
+
+RAG helps reduce hallucinations and allows LLMs
+to answer questions using private or domain-specific data.

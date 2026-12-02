@@ -1,0 +1,6 @@
+Artificial Intelligence (AI) is a field of computer science
+that focuses on building machines capable of performing
+tasks that normally require human intelligence.
+
+AI includes machine learning, deep learning,
+natural language processing and computer vision.

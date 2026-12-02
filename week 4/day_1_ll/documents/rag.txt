@@ -1,0 +1,7 @@
+Retrieval Augmented Generation is an AI architecture
+that combines information retrieval with language models.
+
+RAG retrieves relevant information from external knowledge
+sources and provides that context to an LLM.
+
+Embeddings represent text as numerical vectors.

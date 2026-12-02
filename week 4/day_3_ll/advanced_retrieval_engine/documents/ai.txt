@@ -1,0 +1,1 @@
+Artificial Intelligence is a branch of computer science focused on building systems that perform tasks requiring human intelligence. Machine learning and deep learning are major subfields of AI. AI applications include healthcare, finance, education, robotics and natural language processing.
