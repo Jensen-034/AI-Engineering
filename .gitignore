@@ -24,3 +24,4 @@ __pycache__/
 **/chroma_db/
 *.npy
 *.log
+FastAPI/
