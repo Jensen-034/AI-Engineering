@@ -8,7 +8,7 @@ from langchain_core.output_parsers import StrOutputParser
 load_dotenv()
 
 model = ChatGroq(
-    model=os.environ.get("GROQ_MODEL", "YOUR_SUPPORTED_GROQ_MODEL"),
+    model=os.environ["GROQ_MODEL"],
     temperature=0
 )
 
